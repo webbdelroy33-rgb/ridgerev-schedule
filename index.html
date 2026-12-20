@@ -89,7 +89,7 @@
 
 <div class="header">
   <div class="logo">RidgeRev</div>
-  <div class="generated" id="updatedAt">Updated Sat Dec 19, 6:00 PM CST</div>
+  <div class="generated" id="updatedAt">Updated Sun Dec 20, 12:03 AM CST</div>
 </div>
 
 <div class="main">
@@ -122,13 +122,6 @@
 
 <script>
 let SCHEDULE = {
-  "Saturday, Dec 19": {
-    "CST": [],
-    "MST": [],
-    "EST": [],
-    "PST": [],
-    "_iso": []
-  },
   "Sunday, Dec 20": {
     "CST": [
       "12:00 PM",
@@ -375,9 +368,16 @@ let SCHEDULE = {
       "2026-12-25T14:00:00-06:00",
       "2026-12-25T15:00:00-06:00"
     ]
+  },
+  "Saturday, Dec 26": {
+    "CST": [],
+    "MST": [],
+    "EST": [],
+    "PST": [],
+    "_iso": []
   }
 };
-let DAYS     = ["Saturday, Dec 19", "Sunday, Dec 20", "Monday, Dec 21", "Tuesday, Dec 22", "Wednesday, Dec 23", "Thursday, Dec 24", "Friday, Dec 25"];
+let DAYS     = ["Sunday, Dec 20", "Monday, Dec 21", "Tuesday, Dec 22", "Wednesday, Dec 23", "Thursday, Dec 24", "Friday, Dec 25", "Saturday, Dec 26"];
 const TZS      = ['CST','MST','EST','PST'];
 
 let currentTz = localStorage.getItem('ridgerev_tz') || 'CST';
